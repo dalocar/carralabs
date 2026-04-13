@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NotiTrace – Privacy Policy</title>
+  <style>
+    :root {
+      --indigo: #4338CA;
+      --indigo-dark: #1E1B4B;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --bg: #f9fafb;
+      --card: #ffffff;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(135deg, var(--indigo), var(--indigo-dark));
+      color: #fff;
+      padding: 3rem 1.5rem 2.5rem;
+      text-align: center;
+    }
+    header h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.5px; }
+    header p  { margin-top: .5rem; opacity: .85; font-size: .95rem; }
+    .lang-switch {
+      display: flex;
+      justify-content: center;
+      gap: .75rem;
+      margin-top: 1.25rem;
+    }
+    .lang-switch a {
+      color: #fff;
+      border: 1px solid rgba(255,255,255,.5);
+      border-radius: 20px;
+      padding: .25rem .9rem;
+      font-size: .85rem;
+      text-decoration: none;
+      transition: background .2s;
+    }
+    .lang-switch a:hover, .lang-switch a.active { background: rgba(255,255,255,.2); }
+    main {
+      max-width: 780px;
+      margin: 2.5rem auto;
+      padding: 0 1.5rem 4rem;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem 2rem;
+      margin-bottom: 1.25rem;
+    }
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--indigo);
+      margin-bottom: .9rem;
+      display: flex;
+      align-items: center;
+      gap: .5rem;
+    }
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 1.1rem;
+      background: var(--indigo);
+      border-radius: 2px;
+    }
+    p  { margin-bottom: .75rem; }
+    p:last-child { margin-bottom: 0; }
+    ul { padding-left: 1.4rem; margin-bottom: .75rem; }
+    li { margin-bottom: .35rem; }
+    a  { color: var(--indigo); }
+    .badge {
+      display: inline-block;
+      background: #EEF2FF;
+      color: var(--indigo);
+      border-radius: 6px;
+      padding: .15rem .55rem;
+      font-size: .8rem;
+      font-weight: 600;
+      margin-right: .3rem;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: .85rem;
+      padding-bottom: 2rem;
+    }
+
+    /* Spanish section hidden by default */
+    #es { display: none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>NotiTrace</h1>
+  <p>Privacy Policy · Política de Privacidad</p>
+  <div class="lang-switch">
+    <a href="#" class="active" onclick="showLang('en',this);return false;">English</a>
+    <a href="#" onclick="showLang('es',this);return false;">Español</a>
+  </div>
+</header>
+
+<!-- ═══════════════ ENGLISH ═══════════════ -->
+<main id="en">
+
+  <section>
+    <h2>Overview</h2>
+    <p><strong>NotiTrace</strong> is developed by <strong>Carrasco Labs</strong> (<a href="https://carralabs.com">carralabs.com</a>). This policy explains what data the app handles, how it is used, and your rights as a user.</p>
+    <p><em>Last updated: April 2026.</em></p>
+  </section>
+
+  <section>
+    <h2>Data we collect</h2>
+    <p>NotiTrace stores notification data <strong>exclusively on your device</strong>. We do not operate any server, and your notification content is never transmitted to us or any third party by the app itself.</p>
+    <p>Data stored locally:</p>
+    <ul>
+      <li>App name and package identifier of the notification source</li>
+      <li>Notification title and body text</li>
+      <li>Timestamp of the notification</li>
+      <li>Notification channel name</li>
+    </ul>
+    <p>This data is stored in a local SQLite database on your device and can be deleted at any time from within the app.</p>
+  </section>
+
+  <section>
+    <h2>Permissions used</h2>
+    <p><span class="badge">Notification Listener</span> Required to read notifications as they arrive. The app uses this permission solely to save a local copy of each notification. It does not block, modify, or forward any notification.</p>
+    <p><span class="badge">INTERNET</span> Used exclusively to load banner advertisements (free tier) via Google AdMob. Not used to transmit any user data.</p>
+    <p><span class="badge">REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</span> Requested optionally so the background service can continue running on manufacturer-restricted devices (Xiaomi, Huawei, Samsung).</p>
+    <p><span class="badge">RECEIVE_BOOT_COMPLETED</span> Allows the service to restart automatically after the device reboots.</p>
+  </section>
+
+  <section>
+    <h2>Third-party services</h2>
+
+    <p><strong>Google AdMob</strong> (free tier only)<br/>
+    Ad banners are shown to users who have not purchased the Premium upgrade. AdMob may collect device identifiers and usage data to serve relevant ads. You can review Google's privacy policy at <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>.</p>
+
+    <p><strong>Google Play Billing</strong><br/>
+    The one-time Premium in-app purchase is processed entirely by Google Play. Carrasco Labs does not receive or store any payment information. Google's terms apply: <a href="https://play.google.com/about/play-terms/" target="_blank">play.google.com/about/play-terms</a>.</p>
+  </section>
+
+  <section>
+    <h2>Data retention and deletion</h2>
+    <p>All notification history is stored locally and is deleted when you uninstall the app. You can also delete individual notifications or the entire history at any time from the app's History screen.</p>
+  </section>
+
+  <section>
+    <h2>Children's privacy</h2>
+    <p>NotiTrace is not directed at children under the age of 13. We do not knowingly collect data from children.</p>
+  </section>
+
+  <section>
+    <h2>Changes to this policy</h2>
+    <p>We may update this policy as the app evolves. Material changes will be communicated via an in-app notice or an updated version of this page. Continued use of the app after changes constitutes acceptance.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>For any privacy-related questions, contact us at:<br/>
+    <a href="mailto:privacy@carralabs.com">privacy@carralabs.com</a><br/>
+    <a href="https://carralabs.com">carralabs.com</a></p>
+  </section>
+
+</main>
+
+<!-- ═══════════════ ESPAÑOL ═══════════════ -->
+<main id="es">
+
+  <section>
+    <h2>Resumen</h2>
+    <p><strong>NotiTrace</strong> es desarrollada por <strong>Carrasco Labs</strong> (<a href="https://carralabs.com">carralabs.com</a>). Esta política explica qué datos gestiona la aplicación, cómo se utilizan y tus derechos como usuario.</p>
+    <p><em>Última actualización: abril de 2026.</em></p>
+  </section>
+
+  <section>
+    <h2>Datos que recopilamos</h2>
+    <p>NotiTrace almacena los datos de notificaciones <strong>exclusivamente en tu dispositivo</strong>. No operamos ningún servidor y el contenido de tus notificaciones nunca es transmitido a nosotros ni a terceros por la propia aplicación.</p>
+    <p>Datos almacenados localmente:</p>
+    <ul>
+      <li>Nombre e identificador de paquete de la app que genera la notificación</li>
+      <li>Título y texto de la notificación</li>
+      <li>Fecha y hora de la notificación</li>
+      <li>Nombre del canal de notificación</li>
+    </ul>
+    <p>Estos datos se guardan en una base de datos SQLite local en tu dispositivo y pueden eliminarse en cualquier momento desde la propia app.</p>
+  </section>
+
+  <section>
+    <h2>Permisos utilizados</h2>
+    <p><span class="badge">Acceso a notificaciones</span> Necesario para leer las notificaciones a medida que llegan. La app usa este permiso únicamente para guardar una copia local de cada notificación. No bloquea, modifica ni reenvía ninguna notificación.</p>
+    <p><span class="badge">INTERNET</span> Se usa exclusivamente para cargar los anuncios de banner (versión gratuita) a través de Google AdMob. No se usa para transmitir datos del usuario.</p>
+    <p><span class="badge">REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</span> Se solicita de forma opcional para que el servicio pueda seguir funcionando en dispositivos con restricciones de fabricante (Xiaomi, Huawei, Samsung).</p>
+    <p><span class="badge">RECEIVE_BOOT_COMPLETED</span> Permite que el servicio se reinicie automáticamente tras el arranque del dispositivo.</p>
+  </section>
+
+  <section>
+    <h2>Servicios de terceros</h2>
+
+    <p><strong>Google AdMob</strong> (solo versión gratuita)<br/>
+    Se muestran banners publicitarios a los usuarios que no han adquirido la versión Premium. AdMob puede recopilar identificadores de dispositivo y datos de uso para mostrar anuncios relevantes. Puedes consultar la política de privacidad de Google en <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a>.</p>
+
+    <p><strong>Google Play Billing</strong><br/>
+    La compra única de la versión Premium es gestionada íntegramente por Google Play. Carrasco Labs no recibe ni almacena ningún dato de pago. Se aplican los términos de Google: <a href="https://play.google.com/about/play-terms/" target="_blank">play.google.com/about/play-terms</a>.</p>
+  </section>
+
+  <section>
+    <h2>Retención y eliminación de datos</h2>
+    <p>Todo el historial de notificaciones se almacena localmente y se elimina al desinstalar la app. También puedes borrar notificaciones individuales o el historial completo en cualquier momento desde la pantalla de Historial.</p>
+  </section>
+
+  <section>
+    <h2>Privacidad de menores</h2>
+    <p>NotiTrace no está dirigida a menores de 13 años. No recopilamos datos de menores de forma intencionada.</p>
+  </section>
+
+  <section>
+    <h2>Cambios en esta política</h2>
+    <p>Podemos actualizar esta política a medida que la app evolucione. Los cambios relevantes se comunicarán mediante un aviso en la app o una versión actualizada de esta página. El uso continuado de la app tras los cambios implica la aceptación de los mismos.</p>
+  </section>
+
+  <section>
+    <h2>Contacto</h2>
+    <p>Para cualquier consulta relacionada con la privacidad, contáctanos en:<br/>
+    <a href="mailto:privacy@carralabs.com">privacy@carralabs.com</a><br/>
+    <a href="https://carralabs.com">carralabs.com</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 Carrasco Labs · <a href="https://carralabs.com">carralabs.com</a></p>
+</footer>
+
+<script>
+  function showLang(lang, el) {
+    document.getElementById('en').style.display = lang === 'en' ? 'block' : 'none';
+    document.getElementById('es').style.display = lang === 'es' ? 'block' : 'none';
+    document.querySelectorAll('.lang-switch a').forEach(a => a.classList.remove('active'));
+    el.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
